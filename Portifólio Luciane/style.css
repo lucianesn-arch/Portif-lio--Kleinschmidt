@@ -1,0 +1,65 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    color: black;
+    margin: 0;
+}
+
+header {
+    background-color: navy;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+nav {
+    margin: 10px 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+
+section {
+    background-color: white;
+    margin: 20px;
+    padding: 20px;
+    border: 1px solid #ccc;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 8px;
+    box-sizing: border-box;
+}
+
+button {
+    padding: 8px;
+    cursor: pointer;
+}
+
+/* Tema escuro */
+
+.tema-escuro {
+    background-color: #222;
+    color: white;
+}
+
+.tema-escuro header {
+    background-color: black;
+}
+
+.tema-escuro section {
+    background-color: #444;
+    color: white;
+}
+
+.tema-escuro input,
+.tema-escuro textarea {
+    background-color: #666;
+    color: white;
+}
+``
